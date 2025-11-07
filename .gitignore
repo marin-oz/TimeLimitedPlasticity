@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+
+# Mac OS-specific storage files
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Jupyter NB Checkpoints
+.ipynb_checkpoints/
+
+# exclude data from source control by default
+/data/*
+
+# models
+trained_models/
+
+# data
+*.tar.gz
+*.tar
+*.tfrec
+*.JPEG
+*.png
+*.zip
+*.mp4
+*.tfrec
+
+*.jpg
+*.gif
+
+*.index
+*.data*
+
+#neptune
+.neptune/
+
+# google drive
+.tmp.drivedownload/
+.tmp.driveupload/
